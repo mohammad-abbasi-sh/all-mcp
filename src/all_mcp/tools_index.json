@@ -6,12 +6,12 @@
   "bonbama": "/home/hatch/workspace/github-profile/projects/bonbama-mcp/src/bonbama_mcp/server.py"
  },
  "counts": {
-  "servers": 84,
-  "tools": 477,
+  "servers": 85,
+  "tools": 486,
   "by_catalog": {
    "turkey": {
-    "servers": 44,
-    "tools": 267
+    "servers": 45,
+    "tools": 276
    },
    "germany": {
     "servers": 39,
@@ -9832,6 +9832,189 @@
      "desc": "Check whether sabah.com.tr is reachable right now",
      "desc_fa": "بررسی در دسترس بودن sabah.com.tr",
      "desc_local": "sabah.com.tr erişilebilir mi kontrolü",
+     "params": null
+    }
+   ]
+  },
+  {
+   "id": "gratis-mcp",
+   "catalog": "turkey",
+   "country": "TR",
+   "pypi": "gratis-mcp",
+   "on_pypi": false,
+   "category": "shopping",
+   "title": "Gratis — product search, detail, reviews, categories, brands, prices & stores",
+   "title_local": "Gratis — ürün arama, ürün detayı, yorumlar, kategoriler, markalar, fiyatlar ve mağazalar",
+   "desc": "Unofficial read-only MCP server for Gratis — Türkiye's #1 personal-care & cosmetics retail chain (800+ stores in 81 provinces, founded 2009; 486 brands, 19.5M+ Gratis Kart members): product search, full product detail, reviews, category listings, the category tree, the brand directory, price statistics and the store locator.",
+   "desc_fa": "گراتیس، بزرگ‌ترین زنجیرهٔ مراقبت شخصی و لوازم آرایشی ترکیه (بیش از ۸۰۰ فروشگاه در ۸۱ استان، از ۲۰۰۹؛ ۴۸۶ برند، بیش از ۱۹٫۵ میلیون عضو Gratis Kart): جست‌وجوی محصول با کلیدواژهٔ ترکی (۷۱۹ شامپو)، جزئیات کامل یک محصول (قیمت قفسه / لیست / کارت گراتیس به لیر، وضعیت موجودی، مشخصات، نظرات و آمار بازدید/فروش)، نظرات محصول، محصولات یک دسته (۲٬۰۱۴ محصول در مراقبت پوست)، درخت کامل دسته‌بندی (۱۴ دپارتمان)، فهرست ۴۸۶ برند، آمار قیمت یک جست‌وجو و مکان‌یاب فروشگاه‌ها (۲۶۸ فروشگاه در استانبول).",
+   "desc_local": "Türkiye'nin 1 numaralı kişisel bakım ve kozmetik zinciri Gratis (81 ilde 800+ mağaza, 2009'dan beri; 486 marka, 19,5 milyondan fazla Gratis Kart üyesi): Türkçe anahtar kelimeyle ürün arama (719 şampuan), bir ürünün tam detayı (raf / liste / Gratis Kart fiyatları TL, stok durumu, özellikler, yorumlar ve görüntülenme/satış istatistikleri), ürün yorumları, bir kategorinin ürünleri (Cilt Bakım'da 2.014 ürün), tam kategori ağacı (14 departman), 486 markalık dizin, bir arama için fiyat istatistikleri ve mağaza bulucu (İstanbul'da 268 mağaza).",
+   "repo": "https://github.com/mohammad-abbasi-sh/gratis-mcp",
+   "keywords": [],
+   "place_keywords": [
+    "Türkiye",
+    "Turkey",
+    "ترکیه",
+    "İstanbul",
+    "Istanbul",
+    "استانبول",
+    "Ankara",
+    "آنکارا",
+    "İzmir",
+    "Izmir",
+    "ازمیر",
+    "Antalya",
+    "آنتالیا",
+    "Bursa",
+    "بورسا",
+    "Adana",
+    "آدانا",
+    "Gaziantep",
+    "غازی‌آنتپ",
+    "Konya",
+    "قونیه",
+    "Kayseri",
+    "کایسری",
+    "Mersin",
+    "مرسین",
+    "Eskişehir",
+    "اسکی‌شهر",
+    "Samsun",
+    "سامسون",
+    "Trabzon",
+    "ترابزون",
+    "Bodrum",
+    "بودروم",
+    "Marmaris",
+    "مارماریس",
+    "Fethiye",
+    "فتحیه",
+    "Alanya",
+    "آلانیا",
+    "Çeşme",
+    "چشمه",
+    "Kuşadası",
+    "کوش‌آداسی",
+    "Denizli",
+    "دنیزلی",
+    "Diyarbakır",
+    "دیاربکر",
+    "Erzurum",
+    "ارزروم",
+    "Van",
+    "وان",
+    "Rize",
+    "ریزه",
+    "Edirne",
+    "ادیرنه",
+    "Çanakkale",
+    "چاناک‌قلعه",
+    "Balıkesir",
+    "بالیکسیر",
+    "Tekirdağ",
+    "تکیرداغ",
+    "Aydın",
+    "آیدین",
+    "Muğla",
+    "موغلا",
+    "Afyon",
+    "افیون",
+    "Sivas",
+    "سیواس",
+    "Malatya",
+    "مالاتیا",
+    "Elazığ",
+    "الازیغ",
+    "Şanlıurfa",
+    "شانلی‌اورفا",
+    "Batman",
+    "باتمان",
+    "Mardin",
+    "ماردین",
+    "Cappadocia",
+    "کاپادوکیا",
+    "Göreme",
+    "گورمه",
+    "Side",
+    "سیده",
+    "Kemer",
+    "کمر",
+    "Belek",
+    "بلک",
+    "Didim",
+    "دیدیم",
+    "Ayvalık",
+    "آیوالیک",
+    "Assos",
+    "آسوس",
+    "Pamukkale",
+    "پاموک‌قلعه",
+    "Ephesus",
+    "افسوس",
+    "Troy",
+    "تروآ"
+   ],
+   "tools": [
+    {
+     "name": "gratis_search_products",
+     "desc": "Search products by keyword (Turkish), e.g. şampuan — 24 products per page with prices in TRY, Gratis Kart price, stock status and review counts",
+     "desc_fa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (۲۴ محصول در صفحه)",
+     "desc_local": "Türkçe anahtar kelimeyle ürün arama (sayfa başına 24 ürün)",
+     "params": null
+    },
+    {
+     "name": "gratis_get_product",
+     "desc": "Full detail of one product (numeric id): prices in TRY, stock status, categories, description, features, review summary, view/sales counts, variants and images",
+     "desc_fa": "جزئیات کامل یک محصول: قیمت‌ها، موجودی، مشخصات، نظرات و آمار",
+     "desc_local": "Bir ürünün tam detayı: fiyatlar, stok, özellikler, yorumlar ve istatistikler",
+     "params": null
+    },
+    {
+     "name": "gratis_product_reviews",
+     "desc": "Reviews of one product: total count, average rating and the review list (rating, comment, reviewer, date)",
+     "desc_fa": "نظرات یک محصول (تعداد، میانگین امتیاز و متن‌ها)",
+     "desc_local": "Bir ürünün yorumları (sayı, ortalama puan ve metinler)",
+     "params": null
+    },
+    {
+     "name": "gratis_category_products",
+     "desc": "Products of one category (id from the tree, e.g. 502 Cilt Bakım) — 24 per page",
+     "desc_fa": "محصولات یک دسته (صفحه‌بندی)",
+     "desc_local": "Bir kategorinin ürünleri (sayfalama)",
+     "params": null
+    },
+    {
+     "name": "gratis_list_categories",
+     "desc": "The full nested category tree: 14 top-level departments with subcategories down to leaf level",
+     "desc_fa": "درخت کامل دسته‌بندی: ۱۴ دپارتمان با زیردسته‌ها",
+     "desc_local": "Tam kategori ağacı: 14 departman ve alt kategorileri",
+     "params": null
+    },
+    {
+     "name": "gratis_list_brands",
+     "desc": "The brand directory (486 brands): name + numeric id, optional name filter",
+     "desc_fa": "فهرست برندها: ۴۸۶ برند با شناسه",
+     "desc_local": "Marka dizini: kimlikleriyle 486 marka",
+     "params": null
+    },
+    {
+     "name": "gratis_price_stats",
+     "desc": "Price statistics for a search (first 24 results): min / median / mean / max in TRY, cheapest / most expensive, discount share, top categories",
+     "desc_fa": "آمار قیمت یک جست‌وجو (کمینه/میانه/میانگین/بیشینه، لیر)",
+     "desc_local": "Bir arama için fiyat istatistikleri (min/medyan/ortalama/maks, TL)",
+     "params": null
+    },
+    {
+     "name": "gratis_list_stores",
+     "desc": "Gratis stores (926): name, city, address, phone, store type, returns, coordinates and opening hours — optional city filter",
+     "desc_fa": "فروشگاه‌های گراتیس با فیلتر شهر (۹۲۶ فروشگاه)",
+     "desc_local": "Şehir filtreli Gratis mağazaları (926 mağaza)",
+     "params": null
+    },
+    {
+     "name": "gratis_health",
+     "desc": "Check whether the Gratis API is reachable right now",
+     "desc_fa": "بررسی در دسترس بودن API گراتیس",
+     "desc_local": "Gratis API'sine erişilebilir mi kontrolü",
      "params": null
     }
    ]
@@ -21295,5 +21478,5 @@
    }
   }
  },
- "generated_at": "2026-11-30T10:35:29.107538+00:00"
+ "generated_at": "2026-12-01T09:58:40.231058+00:00"
 }
