@@ -6,12 +6,12 @@
   "bonbama": "/home/hatch/workspace/github-profile/projects/bonbama-mcp/src/bonbama_mcp/server.py"
  },
  "counts": {
-  "servers": 86,
-  "tools": 492,
+  "servers": 87,
+  "tools": 502,
   "by_catalog": {
    "turkey": {
-    "servers": 45,
-    "tools": 276
+    "servers": 46,
+    "tools": 286
    },
    "germany": {
     "servers": 40,
@@ -10015,6 +10015,196 @@
      "desc": "Check whether the Gratis API is reachable right now",
      "desc_fa": "بررسی در دسترس بودن API گراتیس",
      "desc_local": "Gratis API'sine erişilebilir mi kontrolü",
+     "params": null
+    }
+   ]
+  },
+  {
+   "id": "watsons-mcp",
+   "catalog": "turkey",
+   "country": "TR",
+   "pypi": "watsons-mcp",
+   "on_pypi": false,
+   "category": "shopping",
+   "title": "Watsons Türkiye — products, prices & stores",
+   "title_local": "Watsons Türkiye — ürün arama, ürün detayı, yorumlar, kategoriler, markalar, fiyatlar ve mağazalar",
+   "desc": "Unofficial read-only MCP server for Watsons Türkiye — product search, full product detail, reviews, categories, brands, prices and stores.",
+   "desc_fa": "واتسونز، دومین زنجیرهٔ بزرگ بهداشت و زیبایی ترکیه (۵۰۰ فروشگاه در ۷۱ شهر، از ۲۰۰۵؛ گروه AS Watson): جست‌وجوی محصول با کلیدواژهٔ ترکی (۳۶۰ شامپو در نقشهٔ سایت)، جزئیات کامل یک محصول (قیمت قفسه به لیر، موجودی، امتیاز، دسته‌ها و توضیحات)، نظرات واقعی محصول، محصولات یک دسته با قیمت (۲۸ محصول در صفحهٔ اول)، فهرست ۸۳۴ دسته و ۴۹۷ برند، آمار قیمت یک دسته و مکان‌یاب فروشگاه‌ها (۵۴۱ فروشگاه با ساعت کاری). محدودیت صادقانه: جست‌وجوی خود سایت از کار افتاده است (فهرست Solr آن گم شده) و فهرست‌ها فقط صفحهٔ اول را نشان می‌دهند.",
+   "desc_local": "Türkiye'nin 2 numaralı sağlık & güzellik zinciri Watsons (71 ilde 500 mağaza, 2005'ten beri; AS Watson Group): Türkçe anahtar kelimeyle ürün arama (site haritasında 360 şampuan), bir ürünün tam detayı (TL raf fiyatı, stok, puan, kategoriler ve açıklama), gerçek ürün yorumları, fiyatlı kategori ürünleri (ilk sayfada 28 ürün), 834 kategorilik dizin ve 497 markalık dizin, bir kategori için fiyat istatistikleri ve mağaza bulucu (açılış saatleriyle 541 mağaza). Dürüst sınır: sitenin kendi araması çalışmıyor (Solr dizini kayıp) ve listeler yalnızca ilk sayfayı gösterir.",
+   "repo": "https://github.com/mohammad-abbasi-sh/watsons-mcp",
+   "keywords": [],
+   "place_keywords": [
+    "Türkiye",
+    "Turkey",
+    "ترکیه",
+    "İstanbul",
+    "Istanbul",
+    "استانبول",
+    "Ankara",
+    "آنکارا",
+    "İzmir",
+    "Izmir",
+    "ازمیر",
+    "Antalya",
+    "آنتالیا",
+    "Bursa",
+    "بورسا",
+    "Adana",
+    "آدانا",
+    "Gaziantep",
+    "غازی‌آنتپ",
+    "Konya",
+    "قونیه",
+    "Kayseri",
+    "کایسری",
+    "Mersin",
+    "مرسین",
+    "Eskişehir",
+    "اسکی‌شهر",
+    "Samsun",
+    "سامسون",
+    "Trabzon",
+    "ترابزون",
+    "Bodrum",
+    "بودروم",
+    "Marmaris",
+    "مارماریس",
+    "Fethiye",
+    "فتحیه",
+    "Alanya",
+    "آلانیا",
+    "Çeşme",
+    "چشمه",
+    "Kuşadası",
+    "کوش‌آداسی",
+    "Denizli",
+    "دنیزلی",
+    "Diyarbakır",
+    "دیاربکر",
+    "Erzurum",
+    "ارزروم",
+    "Van",
+    "وان",
+    "Rize",
+    "ریزه",
+    "Edirne",
+    "ادیرنه",
+    "Çanakkale",
+    "چاناک‌قلعه",
+    "Balıkesir",
+    "بالیکسیر",
+    "Tekirdağ",
+    "تکیرداغ",
+    "Aydın",
+    "آیدین",
+    "Muğla",
+    "موغلا",
+    "Afyon",
+    "افیون",
+    "Sivas",
+    "سیواس",
+    "Malatya",
+    "مالاتیا",
+    "Elazığ",
+    "الازیغ",
+    "Şanlıurfa",
+    "شانلی‌اورفا",
+    "Batman",
+    "باتمان",
+    "Mardin",
+    "ماردین",
+    "Cappadocia",
+    "کاپادوکیا",
+    "Göreme",
+    "گورمه",
+    "Side",
+    "سیده",
+    "Kemer",
+    "کمر",
+    "Belek",
+    "بلک",
+    "Didim",
+    "دیدیم",
+    "Ayvalık",
+    "آیوالیک",
+    "Assos",
+    "آسوس",
+    "Pamukkale",
+    "پاموک‌قلعه",
+    "Ephesus",
+    "افسوس",
+    "Troy",
+    "تروآ"
+   ],
+   "tools": [
+    {
+     "name": "watsons_search_products",
+     "desc": "Search products by Turkish keyword (sitemap match, 8,325 products)",
+     "desc_fa": "جست‌وجوی محصول با کلیدواژهٔ ترکی (تطابق با نقشهٔ سایت، ۸٬۳۲۵ محصول)",
+     "desc_local": "Türkçe anahtar kelimeyle ürün arama (site haritası eşleşmesi, 8.325 ürün)",
+     "params": null
+    },
+    {
+     "name": "watsons_get_product",
+     "desc": "Full detail of one product: price, stock, rating, categories, description",
+     "desc_fa": "جزئیات کامل یک محصول: قیمت، موجودی، امتیاز، دسته‌ها و توضیحات",
+     "desc_local": "Bir ürünün tam detayı: fiyat, stok, puan, kategoriler ve açıklama",
+     "params": null
+    },
+    {
+     "name": "watsons_product_reviews",
+     "desc": "Reviews of one product: rating, headline, comment, alias, date",
+     "desc_fa": "نظرات یک محصول (امتیاز، تیتر، متن و تاریخ)",
+     "desc_local": "Bir ürünün yorumları (puan, başlık, metin ve tarih)",
+     "params": null
+    },
+    {
+     "name": "watsons_category_products",
+     "desc": "Products of one category (first page, 28 products with prices)",
+     "desc_fa": "محصولات یک دسته با قیمت (صفحهٔ اول، ۲۸ محصول)",
+     "desc_local": "Bir kategorinin fiyatlı ürünleri (ilk sayfa, 28 ürün)",
+     "params": null
+    },
+    {
+     "name": "watsons_list_categories",
+     "desc": "Full category directory (834 categories), optional top filter",
+     "desc_fa": "فهرست کامل دسته‌ها: ۸۳۴ دسته",
+     "desc_local": "Tam kategori dizini: 834 kategori",
+     "params": null
+    },
+    {
+     "name": "watsons_list_brands",
+     "desc": "Brand directory (497 brands), optional name filter",
+     "desc_fa": "فهرست برندها: ۴۹۷ برند",
+     "desc_local": "Marka dizini: 497 marka",
+     "params": null
+    },
+    {
+     "name": "watsons_brand_products",
+     "desc": "Products of one brand (first page, 28 products with prices)",
+     "desc_fa": "محصولات یک برند با قیمت (صفحهٔ اول، ۲۸ محصول)",
+     "desc_local": "Bir markanın fiyatlı ürünleri (ilk sayfa, 28 ürün)",
+     "params": null
+    },
+    {
+     "name": "watsons_list_stores",
+     "desc": "Watsons stores (541), optional city filter",
+     "desc_fa": "فروشگاه‌های واتسونز با فیلتر شهر (۵۴۱ فروشگاه)",
+     "desc_local": "Şehir filtreli Watsons mağazaları (541 mağaza)",
+     "params": null
+    },
+    {
+     "name": "watsons_price_stats",
+     "desc": "Price statistics for one category (min/median/mean/max, TRY)",
+     "desc_fa": "آمار قیمت یک دسته (کمینه/میانه/میانگین/بیشینه، لیر)",
+     "desc_local": "Bir kategori için fiyat istatistikleri (min/medyan/ortalama/maks, TL)",
+     "params": null
+    },
+    {
+     "name": "watsons_health",
+     "desc": "Check whether Watsons is reachable right now",
+     "desc_fa": "بررسی در دسترس بودن watsons.com.tr",
+     "desc_local": "watsons.com.tr erişilebilir mi kontrolü",
      "params": null
     }
    ]
@@ -21713,5 +21903,5 @@
    }
   }
  },
- "generated_at": "2026-12-01T10:38:35.004827+00:00"
+ "generated_at": "2026-12-02T10:28:55.164373+00:00"
 }
